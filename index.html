@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ミナモガス 台所リモコン 2026</title>
+<meta name="claude:search" content="架空の「ミナモガスグループ」2026年モデル給湯器の台所リモコン。スマホの画面いっぱいに表示し、お湯はり、追いだき、たし湯、予約、温度変更を操作できる。メニューから完了メロディやMIDI、音量、エラーの再現を選べる。白い本体に黒い液晶の給湯器リモコンシミュレーター。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@400;500;700;800&family=Saira+Semi+Condensed:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#0f5a60,#0a3438);--deep:light-dark(#0a4449,#062427);--ink:#f3fbfa;--soft:#b9dcdb;--hot:#ff6b35;--shell:light-dark(#f7f8f6,#dfe4e2);--key:light-dark(#e6eae8,#cbd3d1);--dark:#16282b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "M PLUS 1","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h2{font-size:clamp(24px,3.4vw,34px);line-height:1.25}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button,select,input{font:inherit;font-size:16px;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.num{font-family:"Saira Semi Condensed","M PLUS 1",sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+html,body{height:100%}body{overflow:hidden;background:var(--shell);color:var(--dark)}
+main{height:100%;display:flex;flex-direction:column;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) calc(14px + env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) calc(14px + env(safe-area-inset-left,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:700;color:#41585b;min-height:36px}
+h1{font-size:15px;display:flex;align-items:center;gap:6px}
+.top button{min-height:44px;margin-block:-4px;border:0;background:none;font-size:14px;font-weight:700;padding:0 4px}
+.lcd{flex:1 1 0;min-height:0;overflow:hidden;background:#071b20;color:#dffaf7;border-radius:16px;padding:clamp(10px,2.4vh,22px) 18px;display:flex;flex-direction:column;justify-content:space-between;gap:4px;container-type:size}
+.bar{display:flex;gap:8px;font-size:14px;align-items:center;min-height:26px}.bar .num{font-size:24px;margin-right:auto}
+.lcd i{font-style:normal;padding:1px 8px;border-radius:4px;background:#8fe0e6;color:#071b20;font-weight:700;font-size:13px}.lcd i.f{background:var(--hot)}
+.big{display:flex;align-items:baseline;gap:12px;color:#a5d2d0;font-size:17px}
+.big b{font-size:min(46cqh,46cqw);line-height:.92;font-weight:600;color:#fff;margin-left:auto}.big small{font-size:28px;color:#fff}.big.s b{color:#ffb394}.big.e b{color:#ff8a5c}
+.sub{display:flex;gap:26px;color:#a5d2d0;font-size:15px;align-items:baseline}.sub b{font-size:clamp(26px,11cqh,40px);line-height:1;font-weight:600;color:#fff;margin-left:8px}.sub small{font-size:16px;color:#fff}
+.lv{display:flex;gap:4px;height:12px;flex:none}.lv span{flex:1;background:#1c3d44;border-radius:2px}.lv .a{background:#4fd0dc}.lv .t{box-shadow:inset 0 0 0 2px #8fe0e6}
+.msg{font-size:16px;line-height:1.4;min-height:45px;display:flex;align-items:center}
+.lcd.off>*{visibility:hidden}
+.keys{flex:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.keys button,.pair{min-height:clamp(46px,7.6vh,68px);border-radius:11px;border:0;background:var(--key);color:var(--dark);font-weight:700;font-size:15px;box-shadow:0 3px 0 #aab5b2;padding:4px;line-height:1.25;user-select:none;-webkit-user-select:none}
+.keys>button:active{transform:translateY(2px);box-shadow:0 1px 0 #aab5b2}
+.keys .on{background:var(--hot);color:#2b0d00;box-shadow:0 3px 0 #b9431a}.keys .pw.on{background:#17474c;color:#fff;box-shadow:0 3px 0 #0a2b2e}
+.w{grid-column:span 3}.keys .w{font-size:20px}
+.pair{grid-column:span 2;display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;text-align:center;padding:0;font-size:14px}
+.pair.all{grid-column:1/-1;grid-template-columns:1fr 1fr 1fr;font-size:17px}
+.pair button{box-shadow:none;background:none;font-size:20px;width:100%}.pair.all button{font-size:26px}.pair button:active{background:#0002}
+@media(orientation:landscape) and (max-height:560px){main{display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) minmax(0,1fr)}.top{grid-column:1/-1}.lcd{height:100%}.keys{align-content:space-between;gap:8px}.sub b{font-size:24px}.msg{min-height:0;font-size:14px}}
+</style>
+<main>
+<div class="top"><h1><svg width="22" height="22" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2c1 5 7 7 7 13a7 7 0 0 1-14 0c0-4 4-6 7-13z" fill="#ff6b35"/><path d="M3 18q5-4 10 0t10 0v4q-5 4-10 0t-10 0z" fill="#2fa3b0"/></svg>ミナモガス ゆらり26</h1><button id="full" hidden>全画面にする</button></div>
+<div class="lcd" id="lk"></div>
+<div class="keys">
+<button class="pw" data-a="power" data-r="k">運転<br>入/切</button><button class="w" data-a="auto" data-r="k">ふろ自動</button>
+<div class="pair all"><button data-a="t-" data-r="k" aria-label="給湯温度を下げる">▼</button>給湯温度<button data-a="t+" data-r="k" aria-label="給湯温度を上げる">▲</button></div>
+<div class="pair"><button data-a="b-" data-r="k" aria-label="ふろ温度を下げる">▼</button>ふろ温度<button data-a="b+" data-r="k" aria-label="ふろ温度を上げる">▲</button></div>
+<div class="pair"><button data-a="l-" data-r="k" aria-label="湯量を減らす">▼</button>湯量<button data-a="l+" data-r="k" aria-label="湯量を増やす">▲</button></div>
+<button data-a="heat" data-r="k">追いだき</button><button data-a="add" data-r="k">たし湯</button><button data-a="rsv" data-r="k">ふろ予約</button><button id="menu">メニュー</button>
+</div>
+</main>
+<style>
+dialog{border:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#0a3438;color:var(--ink);padding:calc(12px + env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));overflow-y:auto;overscroll-behavior:contain}
+dialog>div{max-width:640px;margin:auto}
+.hd{display:flex;justify-content:space-between;align-items:center}.hd h2{font-size:24px}
+dialog h3{font-size:18px;margin-top:28px}
+.f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px solid #ffffff2b}
+.f>label{flex:1 1 8em;font-weight:500}
+.f select,.f input,dialog button{min-height:44px;border-radius:6px;border:1px solid #ffffff55;background:#ffffff14;padding:6px 12px;max-width:100%}
+.f select option{color:#16282b;background:#fff}.f p,.nt{font-size:14px;color:var(--soft)}.f p{flex-basis:100%}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.sw button[aria-pressed=true]{background:#8fe0e6;color:#0a3438}.sw button.bad{background:var(--hot);color:#2b0d00}
+.use{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}.use b{display:block;font-size:32px;line-height:1.1;font-weight:600}.use small{font-size:15px}
+.nt{margin-top:10px}
+</style>
+<dialog id="dlg" aria-label="メニュー"><div>
+<div class="hd"><h2>メニュー</h2><button id="close">リモコンに戻る</button></div>
+<div class="f"><label for="rt">ふろ予約の沸き上がり時刻</label><input type="time" id="rt" value="20:00"></div>
+<div class="f"><label for="mel">完了メロディ</label><select id="mel"><option value="0">みなも</option><option value="1">ゆげの散歩</option><option value="2">月あかり</option><option value="m" disabled>自分のMIDI</option></select><button id="try">試聴</button></div>
+<div class="f"><label for="mid">MIDIを使う</label><input type="file" id="mid" accept=".mid,.midi"><p id="midm">最初の30秒を給湯器風の音で鳴らします。</p></div>
+<div class="f"><label for="vol">音量</label><select id="vol"><option value="0">消音</option><option value=".3">小</option><option value=".6" selected>中</option><option value="1">大</option></select></div>
+<div class="f"><label for="voi">音声案内</label><select id="voi"><option value="1">あり</option><option value="0">なし</option></select></div>
+<div class="f"><label for="spd">時間の進み方</label><select id="spd"><option value="1">実際の速さ</option><option value="20">20倍</option><option value="60" selected>60倍</option></select></div>
+<div class="f"><label for="sea">季節</label><select id="sea"><option value="8">冬（水温8℃）</option><option value="16">春・秋（16℃）</option><option value="25">夏（25℃）</option></select></div>
+<h3>お湯を使う・故障を試す</h3>
+<div class="sw"><button id="tapK"></button><button id="tapS"></button><button id="gas"></button><button id="main"></button><button id="plug"></button><button id="empty">浴槽を空にする</button></div>
+<p class="nt">閉めたり抜いたりしてお湯を使うと、エラー111・562・032が出ます。元に戻し、運転を切って入れ直すと復帰します。</p>
+<h3>使用量</h3>
+<div class="use num"><div>燃焼<b><span id="ukw"></span><small> kW</small></b></div><div>流量<b><span id="ufl"></span><small> L/分</small></b></div><div>ガス<b><span id="ug"></span><small> m³</small></b></div><div>お湯<b><span id="uw"></span><small> L</small></b></div></div>
+<button id="reset">使用量を0に戻す</button>
+<p class="nt">2026年式 MNM-26FA／台所リモコン MR-26K。会社も製品も架空です。本物の給湯器のエラーやガス臭さには、取扱説明書と契約先のガス会社の案内に従ってください。</p>
+</div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+const TS=[37,38,39,40,41,42,43,44,45,46,47,48,50,55,60],now=new Date();
+let S={power:1,t:42,bt:41,lv:3,pri:'k',tapK:0,tapS:0,plug:1,gas:1,main:1,see:1,v:0,tt:8,mode:'',heat:0,add:0,err:'',rsv:0,clk:now.getHours()*60+now.getMinutes()+now.getSeconds()/60,g:0,w:0,ign:0,fed:0,dry:0,keep:0,msg:'「ふろ自動」でお湯はりを始めます',kw:0,fl:0};
+let midi=null,ac,master,playing=[];
+const target=()=>100+S.lv*20,hm=m=>{m=((m%1440)+1440)%1440|0;return (m/60|0)+':'+String(m%60).padStart(2,'0')};
+
+/* 音 */
+function audio(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state=='suspended')ac.resume();if(!master){master=ac.createGain();master.connect(ac.destination)}master.gain.value=+$('vol').value*.5}catch(e){}}
+function note(m,at,d,g=.3){if(!ac||!master)return;const f=440*2**((m-69)/12),t=ac.currentTime+.03+at,end=t+Math.max(d,.12)+.25;
+ [[1,1,'sine'],[2,.22,'sine'],[3,.1,'triangle']].forEach(([k,a,ty])=>{const o=ac.createOscillator(),e=ac.createGain();o.type=ty;o.frequency.value=f*k;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(g*a,t+.008);e.gain.exponentialRampToValueAtTime(g*a*.35,t+Math.max(d,.12));e.gain.exponentialRampToValueAtTime(.0001,end);o.connect(e).connect(master);o.start(t);o.stop(end+.02);playing.push(o);o.onended=()=>playing=playing.filter(x=>x!=o)})}
+const hush=()=>{playing.forEach(o=>{try{o.stop()}catch(e){}});playing=[]};
+const beep=(m=88,n=1)=>{audio();for(let i=0;i<n;i++)note(m,i*.16,.06,.22)};
+const MEL=[
+ [.2,[[76,1],[79,1],[83,2],[81,1],[79,1],[74,2],[72,1],[76,1],[81,2],[79,1],[78,1],[79,4]],[[52,4],[55,4],[57,4],[55,4]]],
+ [.16,[[72,1],[0,1],[77,1],[0,1],[76,1],[77,1],[81,2],[79,1],[0,1],[74,1],[0,1],[82,1],[81,1],[79,2],[77,1],[81,1],[84,2],[89,4]],[[53,4],[57,4],[55,4],[58,4],[60,4],[65,4]]],
+ [.27,[[69,2],[76,1],[74,2],[71,1],[72,2],[79,1],[77,3],[76,1],[74,1],[72,1],[71,2],[74,1],[69,4]],[[45,3],[52,3],[48,3],[53,3],[45,3],[52,3],[45,4]]]];
+function melody(){audio();hush();const k=$('mel').value;if(k=='m'&&midi){midi.forEach(n=>note(n.m,n.t,n.d,.2));return Math.min(30,Math.max(...midi.map(n=>n.t+n.d)))}
+ const M=MEL[k]||MEL[0];let end=0;[[1,.3],[2,.13]].forEach(([p,g])=>{let t=0;M[p].forEach(([m,l])=>{if(m)note(m,t,l*M[0]*.9,g);t+=l*M[0]});end=Math.max(end,t)});return end}
+function say(t,delay=0){S.msg=t;clearTimeout(say.h);if(+$('voi').value&&+$('vol').value&&window.speechSynthesis)say.h=setTimeout(()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/℃/g,'度'));u.lang='ja-JP';u.volume=+$('vol').value;u.pitch=1.15;speechSynthesis.speak(u)}catch(e){}},delay*1000+250)}
+function parseMidi(buf){const d=new DataView(buf);let p=0;const s4=()=>{let s='';for(let i=0;i<4;i++)s+=String.fromCharCode(d.getUint8(p++));return s},vl=()=>{let v=0,b;do{b=d.getUint8(p++);v=v<<7|b&127}while(b&128);return v};
+ if(s4()!='MThd')throw 0;const hl=d.getUint32(p);p+=4;const nt=d.getUint16(p+2),div=d.getUint16(p+4);p+=hl;if(div&0x8000)throw 0;const tem=[[0,5e5]],ns=[];
+ for(let i=0;i<nt&&p<d.byteLength;i++){const id=s4(),len=d.getUint32(p);p+=4;const end=p+len;if(id!='MTrk'){p=end;i--;continue}let t=0,run=0;const on={};
+  while(p<end){t+=vl();let b=d.getUint8(p);if(b&128)p++;else b=run;
+   if(b==255){const ty=d.getUint8(p++),l=vl();if(ty==81)tem.push([t,d.getUint8(p)<<16|d.getUint8(p+1)<<8|d.getUint8(p+2)]);p+=l}
+   else if(b==240||b==247){const l=vl();p+=l}
+   else{run=b;const h=b>>4,c=b&15,x=d.getUint8(p++),y=h==12||h==13?0:d.getUint8(p++),k=c+'_'+x;if((h==8||h==9)&&c!=9){if(on[k]!=null){ns.push([on[k],t,x]);delete on[k]}if(h==9&&y)on[k]=t}}}
+  p=end}
+ tem.sort((a,b)=>a[0]-b[0]);const sec=k=>{let s=0;for(let i=0;i<tem.length;i++){const a=tem[i][0];if(a>=k)break;s+=(Math.min(k,tem[i+1]?.[0]??k)-a)*tem[i][1]/div/1e6}return s};
+ let r=ns.map(([a,b,m])=>({t:sec(a),d:Math.min(sec(b)-sec(a),2.5),m})).sort((a,b)=>a.t-b.t);if(!r.length)throw 0;const z=r[0].t;r.forEach(n=>n.t-=z);return r.filter(n=>n.t<30).slice(0,700)}
+
+/* 計算 */
+function fail(c,t){S.err=c;S.mode='';S.heat=S.add=0;S.ign=0;hush();beep(80,5);say(t,.8)}
+function stopBath(){S.mode='';S.heat=0;S.add=0}
+function startAuto(){S.mode='fill';S.fed=0;S.dry=0;S.heat=S.add=0;S.rsv=0;say('お湯はりをします。浴槽の栓を確かめてください')}
+function step(real){const sp=+$('spd').value,dt=real*sp/60,c=+$('sea').value;S.clk=(S.clk+dt)%1440;let fk=0,fs=0,fb=0,rh=0;
+ const ok=S.power&&!S.err;
+ if(ok&&S.rsv){const[h,m]=($('rt').value||'20:00').split(':');const rem=((+h*60+ +m)-S.clk+1440)%1440;if(rem<=target()/16+4||rem>1439)startAuto()}
+ const T=ok?S.t:c;if(S.main){if(S.tapK)fk=8;if(S.tapS)fs=10}
+ if(ok&&(S.mode=='fill'||S.add>0)){if(S.main)fb=16;else if((S.dry+=real)>2)return fail('562','給水がありません。エラー562です')}
+ if(ok&&(S.heat||S.mode=='heat')&&S.v>40)rh=10;
+ let need=((fk+fs)*Math.max(0,T-c)+fb*Math.max(0,S.bt-c))*4.186/60;const cap=41.9-rh,sc=need>cap?cap/need:1;fk*=sc;fs*=sc;fb*=sc;need=need*sc+rh;
+ if(need>.1){if(!S.gas){S.kw=0;S.fl=0;if((S.ign+=real)>1.6)fail('111','点火できません。ガス栓を確かめてください。エラー111です');return}S.ign=0}
+ S.kw=need;S.fl=fk+fs+fb;S.g+=need*.06*dt/.95/45;S.w+=S.fl*dt;
+ if(fb){const a=fb*dt;S.tt=(S.v*S.tt+a*S.bt)/(S.v+a);S.v=Math.min(250,S.v+a);S.fed+=a}
+ if(rh)S.tt+=rh*60/4.186/S.v*dt;
+ if(S.v>0){S.tt+=(cl(c+6,10,27)-S.tt)*.0012*dt;if(!S.plug)S.v=Math.max(0,S.v-25*dt)}
+ if(S.add>0&&(S.add-=fb*dt)<=0){S.add=0;say('たし湯が終わりました')}
+ if(S.heat&&S.v<=40){S.heat=0;say('浴槽のお湯が足りません')}
+ if(S.heat&&S.tt>=S.bt+.5){S.heat=0;beep(84,2);say('追いだきが終わりました')}
+ if(S.mode=='fill'){if(!S.plug&&S.fed>70)return fail('032','お湯がたまりません。浴槽の栓を確かめてください。エラー032です');if(S.v>=target())S.mode='heat'}
+ if(S.mode=='heat'&&S.v<=40)S.mode='fill';
+ if(S.mode=='heat'&&S.tt>=S.bt-.1){if(!S.keep){const e=melody();say('お湯はりができました。ごゆっくりどうぞ',e);S.keep=240}S.mode='keep'}
+ if(S.mode=='keep'){S.keep-=dt;if(S.keep<=0){S.keep=0;S.mode='';say('自動保温を終わりました')}else if(S.v<target()-15){S.mode='fill';S.fed=0}else if(S.tt<S.bt-1)S.mode='heat'}
+ if(!S.mode)S.keep=0}
+
+/* 操作 */
+function act(a,r){beep(a.endsWith('-')?84:88);const need=()=>{if(!S.power){S.msg='運転スイッチを入れてください';say(S.msg);return 1}if(S.err){say('エラー'+S.err+'です。原因を直して、運転を入れ直してください');return 1}};
+ if(a=='power'){S.power=S.power?0:1;S.err='';stopBath();S.rsv=0;S.ign=0;if(S.power){S.pri=r;if(S.t>48)S.t=42;say('給湯温度は'+S.t+'℃です')}else{hush();try{speechSynthesis.cancel()}catch(e){}clearTimeout(say.h)}return}
+ if(a=='call'){audio();[79,83,86,91,86,91].forEach((m,i)=>note(m,i*.2,.18));return say('おふろで呼んでいます',1.4)}
+ if(need())return;
+ if(a=='auto'){if(S.mode){stopBath();say('ふろ自動を止めました')}else startAuto()}
+ if(a=='heat'){if(S.heat){S.heat=0;say('追いだきを止めました')}else if(S.v<=40)say('浴槽のお湯が足りません');else if(S.mode=='fill')say('お湯はり中です');else{S.heat=1;S.bt=Math.max(S.bt,Math.min(48,Math.ceil(S.tt)));say('追いだきをします')}}
+ if(a=='add'){if(S.add){S.add=0;say('たし湯を止めました')}else if(S.mode=='fill')say('お湯はり中です');else{S.add=20;S.dry=0;say('たし湯をします')}}
+ if(a=='rsv'){S.rsv=S.rsv?0:1;if(S.rsv)stopBath();say(S.rsv?$('rt').value+'に沸き上がるよう予約しました':'予約を取り消しました')}
+ if(a=='pri'){S.pri=r;say((r=='k'?'台所':'浴室')+'リモコンを優先にしました')}
+ if(a[0]=='t'){if(S.pri!=r)return say('優先は'+(S.pri=='k'?'台所':'浴室')+'リモコンです。変えるには「優先」を押してください');S.t=TS[cl(TS.indexOf(S.t)+(a[1]=='+'?1:-1),0,TS.length-1)];say(S.t>=50?'あついお湯が出ます。給湯温度を'+S.t+'℃にしました':'給湯温度を'+S.t+'℃にしました')}
+ if(a[0]=='b'){S.bt=cl(S.bt+(a[1]=='+'?1:-1),33,48);say('ふろ温度を'+S.bt+'℃にしました')}
+ if(a[0]=='l'){S.lv=cl(S.lv+(a[1]=='+'?1:-1),1,6);say('湯量を'+target()+'Lにしました')}}
+
+/* 表示 */
+const cache={},put=(id,h)=>{if(cache[id]!==h){cache[id]=h;$(id).innerHTML=h}};
+function draw(){const burn=S.kw>.1;
+ const st=S.err?S.msg:S.mode=='fill'?`お湯はり中　あと約${Math.max(1,Math.ceil((target()-S.v)/16+.5))}分`:S.mode=='heat'?'沸かしています':S.heat?`追いだき中　いま${S.tt.toFixed(0)}℃`:S.add>0?'たし湯中':S.msg;
+ const lv='<div class="lv">'+[1,2,3,4,5,6].map(i=>`<span class="${S.v>=100+i*20-10?'a':''} ${i==S.lv?'t':''}"></span>`).join('')+'</div>';
+ $('lk').className='lcd'+(S.power?'':' off');
+ put('lk',`<div class="bar"><span class="num">${hm(S.clk)}</span>${S.rsv?`<i>予約 ${$('rt').value}</i>`:''}${S.mode=='keep'?'<i>保温</i>':''}${burn?'<i class="f">燃焼</i>':''}</div>${S.err?`<div class="big num e">エラー<b>${S.err}</b></div>`:`<div class="big num${S.t>=50?' s':''}">給湯<b>${S.t}</b><small>℃</small></div>`}<div class="sub num"><span>ふろ<b>${S.bt}</b><small>℃</small></span><span>湯量<b>${target()}</b><small>L</small></span></div>${lv}<div class="msg">${st}</div>`);
+ document.querySelectorAll('[data-a]').forEach(b=>{const a=b.dataset.a;b.classList.toggle('on',!!(a=='power'?S.power:a=='auto'?S.mode:a=='heat'?S.heat:a=='add'?S.add>0:a=='rsv'?S.rsv:a=='pri'?S.power&&S.pri==b.dataset.r:0))});
+ const v=(id,t,p,bad)=>{const b=$(id);if(b.textContent!==t)b.textContent=t;if(p!=null)b.setAttribute('aria-pressed',!!p);b.classList.toggle('bad',!!bad)};
+ v('tapK',S.tapK?'台所の蛇口：出ている':'台所の蛇口：止',S.tapK);v('tapS',S.tapS?'シャワー：出ている':'シャワー：止',S.tapS);v('plug',S.plug?'浴槽の栓：閉':'浴槽の栓：抜けている',null,!S.plug);v('gas',S.gas?'ガス栓：開':'ガス栓：閉',null,!S.gas);v('main',S.main?'給水元栓：開':'給水元栓：閉',null,!S.main);
+ $('ukw').textContent=S.kw.toFixed(1);$('ufl').textContent=S.fl.toFixed(1);$('ug').textContent=S.g.toFixed(2);$('uw').textContent=Math.round(S.w)}
+
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{act(b.dataset.a,b.dataset.r);draw()});
+['tapK','tapS','plug','gas','main'].forEach(k=>$(k).onclick=()=>{beep();S[k]=S[k]?0:1;draw()});
+$('empty').onclick=()=>{stopBath();S.v=0;draw()};$('reset').onclick=()=>{S.g=S.w=0;draw()};$('try').onclick=()=>melody();
+$('mid').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{midi=parseMidi(await f.arrayBuffer());const o=$('mel').querySelector('[value=m]');o.disabled=false;$('mel').value='m';$('midm').textContent=`「${f.name}」を完了メロディにしました。`;melody()}catch(x){$('midm').textContent='このファイルは読み込めませんでした。標準のMIDI（.mid）を選んでください。'}};
+const IDS=['spd','sea','vol','voi','mel','rt'],save=()=>{try{localStorage.setItem('minamo26',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(e){}};
+const load=o=>IDS.forEach(i=>{if(o&&o[i]!=null&&!(i=='mel'&&o[i]=='m'))$(i).value=o[i]});
+try{load(JSON.parse(localStorage.getItem('minamo26')))}catch(e){}
+IDS.forEach(i=>$(i).addEventListener('change',()=>{save();if(master)master.gain.value=+$('vol').value*.5;draw()}));
+$('menu').onclick=()=>{beep();$('dlg').showModal()};$('close').onclick=()=>$('dlg').close();
+const root=document.documentElement,fb=$('full');if(root.requestFullscreen&&document.fullscreenEnabled){fb.hidden=false;fb.onclick=()=>{(document.fullscreenElement?document.exitFullscreen():root.requestFullscreen()).catch(()=>fb.hidden=true)};document.addEventListener('fullscreenchange',()=>fb.textContent=document.fullscreenElement?'全画面をやめる':'全画面にする')}
+let last;const boot=d=>{if(d&&d.S)S={...S,...d.S,pri:'k'};last=performance.now();draw();setInterval(()=>{const n=performance.now();let r=Math.min(1.5,(n-last)/1000);last=n;while(r>0){step(Math.min(.1,r));r-=.1}draw()},100)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S}));hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
